@@ -15,7 +15,7 @@ Line: 71
 > Also you need to change the text from these lines to reflect the new text:
 > The command text is parsed using a preg_match is button text is not the some in webhook handler nothing will be handle.
 
-               `if (preg_match("/\bBalance\b/i", $text)) {`
+                `if (preg_match("/\bBalance\b/i", $text)) {`
                     `$telegram->getCommandBus()->handler('/balance', $updates);`
                 `}`
                 `elseif (preg_match("/\bInvest\b/i", $text)) {`
