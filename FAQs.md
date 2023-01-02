@@ -47,6 +47,6 @@ In webhookhandler file!
 
 ***
 
-## Will there be any release?
+## Will there be any release of BladeBTC?
 
 _Not at the moment, BladeBTC is constantly evolving so it would be impractical to make a release with each update._
