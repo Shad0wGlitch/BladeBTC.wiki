@@ -2,11 +2,16 @@
 
 > You need to change your wallet password without special characters (Ex. BladeBTC#%£$ - BladeBTC123)
 
+***
+
+
 ## Undefined offset: 1
 File: OutCommand.php
 Line: 71
 
 > Be sure to indicate the amount like /out 0.003 (this will be resolved in the next update)
+
+***
 
 ## How i can change the language?
 
