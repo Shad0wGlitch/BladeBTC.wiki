@@ -44,3 +44,9 @@ _To change the language you need to edit each command._
 
 In webhookhandler file!
 [Webhook Handler File](https://github.com/Shad0wGlitch/BladeBTC/blob/master/BladeBTC/BladeBTC/WebHookHandler.php)
+
+***
+
+## Will there be any release?
+
+_Not at the moment, BladeBTC is constantly evolving so it would be impractical to make a release with each update._
